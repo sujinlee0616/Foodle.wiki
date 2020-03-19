@@ -16,5 +16,5 @@
 
 #### r_No  
  - 몇 번째 지역의 몇 번째 페이지의 몇 번째 글인지를 체크해서, 음식점 번호가 겹치지 않게 하였음. 
- - r_No = z + j*category + i*page*category 
+ - r_No = z + j*category + i*page*category     
    0<=i<ac.size(), 0<=j<page, 0<=z<category 해서 for문 돌림 
